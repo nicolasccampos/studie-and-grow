@@ -7,13 +7,13 @@ APIs REST](./APIs-REST.md)
 - [
 Arquitetura de Software](./Arquitetura-de-Software.md)
 - [
-Banco de Dados e SQL](./Banco-de-Dados-e-SQL.md)
+MySQL](./MySQL.md)
 - [
 PostgreSQL](./PostgreSQL.md)
 - [
 Testes de Software](./Testes-de-Software.md)
+- [AZ/DP 900 - Microsoft](./AZDP-900-Microsoft.md)
 - [BackEnd](./BackEnd.md)
-- [Certificações ](./Certificações.md)
 - [Cloud](./Cloud.md)
 - [FrontEnd](./FrontEnd.md)
 - [Git/GitHub](./GitGitHub.md)
