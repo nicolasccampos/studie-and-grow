@@ -1,3 +1,0 @@
-# 
-Arquitetura de Software
-

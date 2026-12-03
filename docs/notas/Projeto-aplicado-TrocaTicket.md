@@ -1,10 +1,10 @@
-# Project — TrocaTicket
+# Projeto aplicado — TrocaTicket
 
 
-**Plataforma de Planejamento e Precificação de Eventos**
+Plataforma de Planejamento e Precificação de Eventos
 
 
-Projeto Interdisciplinar | Ciência da Computação | FECAP | 2026.2
+Projeto Interdisciplinar | Ciência da Computação | FECAP
 
 
 ## 1. Contexto
@@ -111,16 +111,7 @@ A gestão das atividades utiliza conceitos de Kanban, organização de tarefas, 
 O objetivo é proporcionar visibilidade do trabalho, identificar bloqueios e organizar a colaboração entre os integrantes.
 
 
-## 10. Participação individual e aprendizados
-
-
-**Minha participação:**
-
-
-[Descrever as atividades que foram efetivamente realizadas por você.]
-
-
-**Principais conhecimentos desenvolvidos:**
+## 10. Aprendizados
 
 - Engenharia de requisitos.
 - Organização e planejamento de software.
@@ -128,12 +119,6 @@ O objetivo é proporcionar visibilidade do trabalho, identificar bloqueios e org
 - Desenvolvimento Web.
 - Integração entre sistemas.
 - Colaboração e versionamento.
-
-**Desafios encontrados:**
-
-
-[Registrar desafios reais, decisões técnicas e aprendizados obtidos durante o desenvolvimento.]
-
 
 ---
 
@@ -144,5 +129,5 @@ O objetivo é proporcionar visibilidade do trabalho, identificar bloqueios e org
 **Instituição:** FECAP — Ciência da Computação.
 
 
-**Período:** Segundo semestre de 2026.
+**Período realizado:** Segundo semestre de 2026.
 

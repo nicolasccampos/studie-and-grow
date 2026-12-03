@@ -1,16 +1,16 @@
 # Engenharia de Requisitos, UX & Gestão Ágil
 
 
-Fundamentos sobre planejamento de software, levantamento de requisitos, experiência do usuário, prototipagem e metodologias ágeis.
+Esta documentação reúne conceitos estudados durante a graduação em Ciência da Computação e os relaciona a situações práticas de desenvolvimento de sistemas. O foco está em compreender o problema, identificar as necessidades dos usuários, definir requisitos, estruturar informações e organizar o trabalho da equipe.
 
 
 ## Sobre este conteúdo
 
 
-O desenvolvimento de software não começa na programação. Antes de implementar uma aplicação, é necessário compreender o problema, identificar as necessidades dos usuários, definir os requisitos, estruturar as informações e organizar o trabalho da equipe.
+Esta documentação reúne conceitos estudados durante a graduação em Ciência da Computação, relacionando fundamentos teóricos a situações práticas de desenvolvimento de sistemas. 
 
 
-Esta documentação reúne conceitos estudados durante a graduação em Ciência da Computação, relacionando fundamentos teóricos a situações práticas de desenvolvimento de sistemas.
+Com o objetivo de compreender o problema, identificar as necessidades dos usuários, definir os requisitos, estruturar as informações e organizar o trabalho da equipe.
 
 
 ---
@@ -66,12 +66,12 @@ Exemplos:
 Método utilizado para organizar requisitos de acordo com sua prioridade.
 
 
-| Prioridade  | Significado                        |
-| ----------- | ---------------------------------- |
-| Must have   | Essencial para o projeto           |
-| Should have | Importante, mas não essencial      |
-| Could have  | Desejável                          |
-| Won't have  | Não será implementado nesta versão |
+| Prioridade  | Significado                                      |
+| ----------- | ------------------------------------------------ |
+| Must have   | Requisito essencial para esta versão do projeto  |
+| Should have | Requisito importante, mas não essencial          |
+| Could have  | Melhoria desejável, se houver tempo e recursos   |
+| Won't have  | Requisito que não será desenvolvido nesta versão |
 
 
 A priorização ajuda a equipe a concentrar esforços nas funcionalidades mais importantes e evitar o crescimento descontrolado do escopo.
