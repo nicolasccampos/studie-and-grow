@@ -211,3 +211,18 @@ O hash permite verificar uma senha durante a autenticação sem guardar sua vers
 
 A modelagem de entidades permite representar os dados e relacionamentos de um sistema. A separação entre usuários e URLs possibilita implementar autenticação, histórico individual e controle de acesso aos registros.
 
+
+### **Camadas de backend, ORM e migrações**
+
+
+Um sistema pode separar sua arquitetura em apresentação, serviços e acesso a dados. A camada de serviços concentra as regras de negócio, enquanto a camada de acesso a dados abstrai a comunicação com o banco.
+
+
+Spring gerencia objetos e suas dependências. Hibernate realiza o mapeamento entre objetos Java e tabelas relacionais (ORM). Liquibase controla as mudanças na estrutura do banco por meio de migrações (_changesets_). XML pode ser utilizado para configurações e mapeamentos, enquanto JSON é muito utilizado para troca de dados em APIs.
+
+
+### **Abstração por interfaces**
+
+
+Uma interface Java define um contrato que as implementações precisam seguir. Quando uma classe depende de uma interface, e não de uma implementação específica, podemos substituir a implementação sem necessariamente modificar a classe que utiliza esse contrato. Isso reduz o acoplamento e facilita a manutenção e evolução do sistema.
+
