@@ -226,3 +226,9 @@ Spring gerencia objetos e suas dependências. Hibernate realiza o mapeamento ent
 
 Uma interface Java define um contrato que as implementações precisam seguir. Quando uma classe depende de uma interface, e não de uma implementação específica, podemos substituir a implementação sem necessariamente modificar a classe que utiliza esse contrato. Isso reduz o acoplamento e facilita a manutenção e evolução do sistema.
 
+
+### **Injeção de dependências pelo construtor**
+
+
+Na injeção de dependências pelo construtor, o Spring fornece os objetos necessários quando cria um componente. O construtor recebe essas dependências e as armazena nos atributos da classe. Isso evita que a classe precise criar e gerenciar manualmente os objetos de que depende.
+
